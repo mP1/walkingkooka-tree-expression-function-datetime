@@ -180,7 +180,7 @@ final class NumberExpressionFunctionLocalDateWeekdayWeekNum<C extends Expression
                 weekOfYear = SATURDAY_START.weekOfYear();
                 break;
             case 21:
-                weekOfYear = WeekFields.ISO.weekOfYear();
+                weekOfYear = WeekFields.ISO.weekOfWeekBasedYear();
                 break;
             default:
                 // If return_type is out of the range specified in the table above, a #NUM! error is returned.

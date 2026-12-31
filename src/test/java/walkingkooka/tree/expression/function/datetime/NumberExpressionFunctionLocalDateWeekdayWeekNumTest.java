@@ -624,6 +624,24 @@ public final class NumberExpressionFunctionLocalDateWeekdayWeekNumTest extends N
     }
 
     @Test
+    public void testWeeknum20181231Type21() {
+        this.weeknumApplyAndCheck(
+                LocalDate.of(2018, 12, 31),
+                21,
+                1
+        );
+    }
+
+    @Test
+    public void testWeeknum20210101Type21() {
+        this.weeknumApplyAndCheck(
+                LocalDate.of(2021, 1, 1),
+                21,
+                53
+        );
+    }
+
+    @Test
     public void testWeeknum20211231Type21() {
         this.weeknumApplyAndCheck(
                 LocalDate.of(2021, 12, 31),
